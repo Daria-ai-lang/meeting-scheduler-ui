@@ -1,0 +1,23 @@
+{
+  "name": "meeting-scheduler-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Веб-интерфейс для серверного приложения «Выбор времени для общей встречи» (ЛР №7)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "eslint": "^9.17.0",
+    "globals": "^15.14.0",
+    "jsdom": "^25.0.1",
+    "vite": "^6.0.7",
+    "vitest": "^3.0.4"
+  }
+}
